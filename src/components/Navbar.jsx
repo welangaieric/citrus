@@ -22,7 +22,7 @@ const Navbar = () => {
         <div >
             <a href="#Home" className='flex items-center gap-2'>
                 {/* <img src="/images/logo.png" alt="logo" /> */}
-                <p className='text-orange font-black '>Citrus</p>
+                <p className='text-orange font-black '>Cit<span className='text-white'>ru</span>s</p>
             </a>
             <ul>
                 {navLinks.map((link)=>(

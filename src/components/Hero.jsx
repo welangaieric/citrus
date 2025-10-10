@@ -101,6 +101,8 @@ const Hero = () => {
       x: "random(-100, 100)",
       y: "random(-100, 100)",
       stagger: 0.1,
+      ease:'power4.out',
+      duration:2.4,
       onComplete: () => split.revert(), // <-- restores original innerHTML
     });
 
